@@ -28,3 +28,7 @@ are the current publication status.
 Start with `E031-REPORT.md`, `E031-TRAINING-PROVENANCE.json`,
 `E031-LICENSE-ANALYSIS.md`, `E031-DATA-EXCLUSION-AUDIT.md`,
 `TECHNICAL-REPORT.md`, and `REPRODUCIBILITY.md`.
+
+## Related projects
+
+[Model comparisons](https://github.com/majorminorlabs/research-model-comparisons) · [All projects](https://github.com/majorminorlabs/majorminorlabs)
